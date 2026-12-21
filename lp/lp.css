@@ -83,7 +83,7 @@ h1,h2,h3,p,ul,ol,dl,dd{margin:0}
 .fv__cta .btn{height:62px}
 .fv__price{font-size:11px;line-height:1.6;text-align:center;color:var(--n-sub)}
 .fv__price strong{font-weight:400}
-.fv__note{font-size:10px;line-height:1.5;color:var(--n-sub)}
+.fv__lead{margin-top:-4px;font-size:14px;font-weight:700;line-height:1.6;color:#fff}
 
 /* ===== 明るいセクション共通 ===== */
 .sec{padding:40px 20px}
@@ -240,7 +240,7 @@ h1,h2,h3,p,ul,ol,dl,dd{margin:0}
   .fv__cta .cta-note{text-align:left}
   .fv__price{font-size:13px;text-align:left}
   .fv__price strong{font-size:18px;font-weight:700;color:#fff;margin:0 2px}
-  .fv__note{font-size:12px}
+  .fv__lead{margin-top:-8px;font-size:clamp(15px,1.4vw,19px)}
 
   .sec{padding:80px 40px}
   .sec__in{gap:28px}
